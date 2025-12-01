@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P8 Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <section class="profile-card">
+      <div class="profile-card__top">
+        <img src="assets/images/avatar_male.png" alt="Avatar" class="profile-card__avatar" />
+        <div class="profile-card__info">
+          <p class="profile-card__subtitle">Report for</p>
+          <h1 class="profile-card__name">Alex Johnson</h1>
+        </div>
+      </div>
+      <div class="profile-card__bottom">
+        <button class="time-toggle time-toggle--active" data-timeframe="daily">
+          Daily
+        </button>
+        <button class="time-toggle" data-timeframe="weekly">
+          Weekly
+        </button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards-container">
+    </section>
+  </main>
+
+  <template id="card-template">
+    <article class="card">
+      <div class="card__background"></div>
+      <div class="card__content">
+        <header class="card__header">
+          <h2 class="card__title"></h2>
+          <button class="card__menu" aria-label="More options">
+            ···
+          </button>
+        </header>
+        <div class="card__body">
+          <p class="card__current"></p>
+          <p class="card__previous"></p>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
